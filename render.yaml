@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: vyra
+    runtime: docker
+    plan: free
+    region: singapore
+    branch: main
+    dockerfilePath: ./Dockerfile.render
+    dockerContext: .
+    healthCheckPath: /health
+    envVars:
+      - key: VYRA_PUBLIC_BETA
+        value: "1"
+      - key: VYRA_STATIC_DIR
+        value: /app/public
+      - key: VYRA_DB_PATH
+        value: /tmp/vyra_users.sqlite3
+      - key: VYRA_JWT_SECRET
+        generateValue: true
+      - key: PYTHONUNBUFFERED
+        value: "1"
