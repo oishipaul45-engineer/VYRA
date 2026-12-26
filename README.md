@@ -19,7 +19,7 @@
 
 <br/>
 
-[**DISCOVER VYRA**](#-the-five-dimensions) · [**EXPLORE THE ARCHITECTURE**](#-inside-the-system) · [**RUN LOCALLY**](#-enter-vyra)
+[**LIVE DEMO**](https://vyra-889o.onrender.com/) · [**DISCOVER VYRA**](#-the-five-dimensions) · [**EXPLORE THE ARCHITECTURE**](#-inside-the-system) · [**RUN LOCALLY**](#-enter-vyra)
 
 </div>
 
@@ -28,11 +28,11 @@
 
 ## 🌐 VYRA — LIVE WEBSITE
 
-**[🚀 LAUNCH VYRA](https://vyra-production-adbf19d0.up.railway.app)**
+**[🚀 LAUNCH VYRA](https://vyra-889o.onrender.com/)**
 
 Experience VYRA's interactive 3D fintech interface, account system, savings Vaults, Circles, and simulated payments.
 
-**Status:** Public beta | Hosted on Railway
+**Status:** Live public demo | Hosted on Render
 
 > VYRA currently uses simulated financial transactions. No real-money transfers are enabled.
 
