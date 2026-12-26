@@ -23,14 +23,8 @@ SECRET = os.getenv("VYRA_JWT_SECRET", "")
 if len(SECRET) < 32:
     raise RuntimeError("Missing or weak VYRA_JWT_SECRET in backend/.env")
 
-# VYRA RAILWAY BETA SAFETY: fail closed unless this is an invite-only demo.
-if os.getenv("RAILWAY_ENVIRONMENT") and os.getenv("VYRA_PUBLIC_BETA") != "1":
-    raise RuntimeError("Railway deployment requires VYRA_PUBLIC_BETA=1")
-if os.getenv("VYRA_PUBLIC_BETA") == "1":
-    if not os.getenv("VYRA_ALLOWED_SIGNUP_EMAILS", "").strip():
-        raise RuntimeError("Missing VYRA_ALLOWED_SIGNUP_EMAILS for the public beta")
-    if not os.getenv("VYRA_DB_PATH", "").startswith("/data/"):
-        raise RuntimeError("Beta database must be on the persistent /data volume")
+# Public demo mode disables payment/checkout routers and serves the Vite build.
+# SQLite is intentionally ephemeral on free Render; use persistent storage for real accounts.
 
 DB_PATH = Path(os.getenv("VYRA_DB_PATH", str(BASE_DIR / "vyra_users.sqlite3")))
 
@@ -217,11 +211,6 @@ def health():
 def signup(body: Signup):
     name = body.name.strip()
     email = str(body.email).strip().lower()
-    if os.getenv("VYRA_PUBLIC_BETA") == "1":
-        allowed = {e.strip().lower() for e in os.getenv("VYRA_ALLOWED_SIGNUP_EMAILS", "").split(",") if e.strip()}
-        if email not in allowed:
-            raise HTTPException(status_code=403, detail="This beta is invite-only")
-
     if len(name) < 2:
         raise HTTPException(status_code=422, detail="Name is too short")
 
