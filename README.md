@@ -1,277 +1,248 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:12101C,50:45266F,100:FF6B45&text=VYRA&fontSize=100&fontColor=FFFFFF&fontAlignY=43&stroke=FF805F&strokeWidth=1&desc=MONEY%20IN%20MOTION&descSize=19&descAlignY=71&animation=fadeIn" width="100%" alt="VYRA"/>
-
-### THE FINANCIAL EXPERIENCE, REIMAGINED.
-
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=23&duration=2700&pause=900&color=FF7855&center=true&vCenter=true&width=760&lines=MONEY+WAS+NEVER+MEANT+TO+STAND+STILL.;NEITHER+WAS+ITS+INTERFACE.;WELCOME+TO+VYRA." alt="Money in motion"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=300&color=0:10101C,35:39244F,70:FF684B,100:42E6D0&text=VYRA&fontSize=112&fontColor=FFFFFF&fontAlignY=43&stroke=FF806B&strokeWidth=1.5&desc=MONEY%20IN%20MOTION&descSize=20&descAlignY=69&animation=twinkling" width="100%" alt="VYRA — Money in Motion"/>
 
 <br/>
 
-**An immersive financial experience where technology becomes intuitive, interactions become expressive, and money becomes something you can understand at a glance.**
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=22&duration=2800&pause=900&color=FF806B&center=true&vCenter=true&width=760&lines=FINANCE%2C+WITH+A+SENSE+OF+MOVEMENT.;A+LIVING+INTERFACE.+NOT+ANOTHER+DASHBOARD.;MEET+VYRA." alt="Animated VYRA introduction"/>
 
 <br/>
 
-[![React](https://img.shields.io/badge/REACT-19-111020?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TYPESCRIPT-111020?style=for-the-badge&logo=typescript&logoColor=3178C6)](https://www.typescriptlang.org/)
-[![Three.js](https://img.shields.io/badge/THREE.JS-3D-111020?style=for-the-badge&logo=threedotjs&logoColor=FFFFFF)](https://threejs.org/)
-[![FastAPI](https://img.shields.io/badge/FASTAPI-API-111020?style=for-the-badge&logo=fastapi&logoColor=009688)](https://fastapi.tiangolo.com/)
+### A more expressive way to experience everyday finance.
+
+An immersive fintech interface built around motion, interactive 3D objects, and thoughtful financial tools. Explore your money through a visual language that feels alive — from a kinetic financial core to orbiting group spaces and glass-like savings vaults.
 
 <br/>
 
-[**LIVE DEMO**](https://vyra-889o.onrender.com/) · [**DISCOVER VYRA**](#-the-five-dimensions) · [**EXPLORE THE ARCHITECTURE**](#-inside-the-system) · [**RUN LOCALLY**](#-enter-vyra)
+<a href="https://vyra-889o.onrender.com/"><img src="https://img.shields.io/badge/OPEN%20LIVE%20DEMO-FF684B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open live demo"/></a>
+<a href="https://github.com/oishipaul45-engineer/VYRA"><img src="https://img.shields.io/badge/VIEW%20SOURCE-171522?style=for-the-badge&logo=github&logoColor=white" alt="View source"/></a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/React-19-171522?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/TypeScript-6-171522?style=flat-square&logo=typescript&logoColor=3178C6"/>
+<img src="https://img.shields.io/badge/Three.js-3D-171522?style=flat-square&logo=threedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/FastAPI-Backend-171522?style=flat-square&logo=fastapi&logoColor=009688"/>
+<img src="https://img.shields.io/badge/Render-Deployed-171522?style=flat-square&logo=render&logoColor=white"/>
 
 </div>
 
 ---
 
+## ✦ The experience
 
-## 🌐 VYRA — LIVE WEBSITE
+<div align="center">
+  <img src="https://raw.githubusercontent.com/oishipaul45-engineer/VYRA/main/src/assets/hero.png" width="88%" alt="VYRA visual asset"/>
+  <br/>
+  <sub>VYRA — a financial interface designed around depth, colour and motion.</sub>
+</div>
 
-**[🚀 LAUNCH VYRA](https://vyra-889o.onrender.com/)**
+VYRA is built on a simple idea: financial tools can be functional without feeling mechanical. Instead of presenting everything as rows of numbers and conventional cards, the experience uses a distinct visual system to make balances, activity, shared expenses and goals easier to explore.
 
-Experience VYRA's interactive 3D fintech interface, account system, savings Vaults, Circles, and simulated payments.
+**The visual direction:** deep ink surfaces, warm coral, electric mint, translucent materials, dimensional objects and deliberate motion.
 
-**Status:** Live public demo | Hosted on Render
-
-> VYRA currently uses simulated financial transactions. No real-money transfers are enabled.
-
----
-
-## `01 / THE MANIFESTO`
-
-### Finance doesn't need another ordinary interface.
-
-It needs clarity. Personality. Movement.
-
-**VYRA** explores a new language for digital finance—one where spending becomes a visual story, savings become visible progress, and financial interactions feel fluid rather than mechanical.
-
-We believe a financial interface should be more than a collection of numbers.
-
-> **Don't just track the movement. Experience it.**
-
-```text
-╔══════════════════════════════════════════════════════╗
-║                                                      ║
-║   V Y R A                                            ║
-║                                                      ║
-║   01  SEE THE MONEY.                                 ║
-║   02  FEEL THE MOVEMENT.                             ║
-║   03  OWN THE EXPERIENCE.                            ║
-║                                                      ║
-║   A DIFFERENT WAY TO INTERACT WITH FINANCE.           ║
-║                                                      ║
-╚══════════════════════════════════════════════════════╝
-```
-
----
-
-## `02 / THE FIVE DIMENSIONS`
-
-### One experience. Five connected spaces.
+## ✧ Explore the five spaces
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 01 — HOME
-**Your financial universe, at a glance.**
+### ◉ HOME — Your living core
 
-An expressive overview with a 3D money core, recent activity, financial highlights and quick actions.
+A personal financial overview centred around an animated 3D core. Switch between balance, spending and savings views, explore recent activity and reach everyday actions.
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 02 — PAY
-**Money, in motion.**
+### ⇄ PAY — Money in motion
 
-A focused interface for simulated payments and requests, with clear confirmation and transaction recording.
+A focused payment studio for recording simulated transfers and requests, with transaction history and a 3D payment-card visual.
 
 </td>
 </tr>
 <tr>
-<td>
+<td width="50%" valign="top">
 
-### 03 — FLOW
-**Give your spending a shape.**
+### ∿ FLOW — Your spending, visualized
 
-Explore transaction activity and spending patterns through an interactive visual experience.
+Explore transaction activity and spending patterns through a dedicated visual space, designed to make the movement of money easier to understand.
 
 </td>
-<td>
+<td width="50%" valign="top">
 
-### 04 — CIRCLES
-**Better together.**
+### ◎ CIRCLES — Better together
 
-Visualize shared expenses, group balances and the financial relationships that connect people.
+Create shared groups, add members, record expenses and calculate balances. An interactive 3D orbit visual connects the people in each circle.
 
 </td>
 </tr>
 <tr>
-<td colspan="2" align="center">
+<td colspan="2" valign="top">
 
-### 05 — VAULTS
-**Tomorrow starts with what you save today.**
+### ◈ VAULTS — Make progress visible
 
-Create personal savings goals, add contributions and see your progress move toward something meaningful.
+Create savings goals, add contributions and watch a dimensional glass vault fill with colourful geometric pieces as your goal progresses.
 
 </td>
 </tr>
 </table>
 
----
+## ✧ The 3D layer
 
-## `03 / THE EXPERIENCE ENGINE`
+3D is part of the product experience, not just decoration.
 
-VYRA blends modern frontend engineering with a deliberately unconventional visual identity.
+| Scene | What it does |
+|:--|:--|
+| **Kinetic V** | A responsive 3D centrepiece that changes with the selected financial view. |
+| **Money Core** | A dimensional payment visual used in the Pay experience. |
+| **Circles Universe** | Orbiting 3D nodes represent members in a shared expense group. |
+| **Vault Capsule** | A glass-like chamber fills with floating pieces as savings progress. |
+| **Motion system** | Page transitions and interface feedback bring the spaces together. |
 
-| EXPERIENCE LAYER | TECHNOLOGY | PURPOSE |
-|:---|:---|:---|
-| Interface | React | Component-driven experience |
-| Language | TypeScript | Typed application logic |
-| Visual engine | Three.js | Interactive 3D rendering |
-| 3D integration | React Three Fiber + Drei | React-based 3D experiences |
-| Motion | Motion | Animated interactions |
-| Design language | CSS | Editorial layouts and styling |
-| Backend | FastAPI | Authentication API |
-| Storage | SQLite | Local user accounts |
-| Identity | JWT | Authenticated sessions |
-| Tooling | Vite | Frontend development and builds |
+The 3D scenes are built with Three.js through React Three Fiber and Drei. Motion preferences are respected through a reduced-motion setting, and scenes are configured to avoid unnecessary rendering when reduced motion is enabled.
 
-<details>
-<summary><b>✦ Explore the interaction details</b></summary>
+## ✧ Built with
 
-<br/>
+<div align="center">
 
-- Cinematic entrance with an interactive 3D payment card
-- Expressive typography and asymmetric compositions
-- Animated transitions between financial spaces
-- Custom cursor interactions
-- Local transaction and savings simulation
-- Reduced-motion preference
-- Amount visibility controls
-- Responsive interface and navigation
-- Account creation and password-based login
+| Layer | Technology |
+|:--|:--|
+| Frontend | React 19, TypeScript |
+| 3D rendering | Three.js, React Three Fiber, Drei |
+| Motion | Motion |
+| Icons | Lucide React |
+| Build tooling | Vite |
+| Backend API | FastAPI, Python |
+| Authentication | JWT |
+| Persistence | SQLite |
+| Deployment | Render |
 
-</details>
+</div>
 
----
-
-## `04 / INSIDE THE SYSTEM`
+## ✧ How the pieces connect
 
 ```mermaid
-flowchart TD
-    V["VYRA"] --> UI["INTERACTIVE FRONTEND"]
-    V --> API["AUTHENTICATION API"]
+flowchart LR
+    U(["You"]) --> WEB["VYRA Interface"]
+    WEB --> HOME["Home"]
+    WEB --> PAY["Pay"]
+    WEB --> FLOW["Flow"]
+    WEB --> CIRCLES["Circles"]
+    WEB --> VAULTS["Vaults"]
 
-    UI --> HOME["HOME"]
-    UI --> PAY["PAY"]
-    UI --> FLOW["FLOW"]
-    UI --> CIRCLES["CIRCLES"]
-    UI --> VAULTS["VAULTS"]
+    WEB --> SCENES["Three.js / React Three Fiber"]
+    WEB <--> API["FastAPI"]
+    API <--> AUTH["JWT Authentication"]
+    API <--> DB[("SQLite Workspace")]
 
-    UI --> LOCAL[("LOCAL DEMO DATA")]
-
-    API --> AUTH["ACCOUNT IDENTITY"]
-    AUTH --> SQL[("SQLITE DATABASE")]
-
-    style V fill:#FF7040,color:#ffffff,stroke:#FF7040
-    style UI fill:#251B35,color:#ffffff,stroke:#9F78DD
-    style API fill:#251B35,color:#ffffff,stroke:#9F78DD
+    style U fill:#FF684B,color:#fff,stroke:#FF684B
+    style WEB fill:#211B2D,color:#fff,stroke:#45E6D0
+    style SCENES fill:#211B2D,color:#fff,stroke:#B9A4E8
+    style API fill:#211B2D,color:#fff,stroke:#FF806B
+    style DB fill:#211B2D,color:#fff,stroke:#45E6D0
 ```
 
-The application currently uses a FastAPI authentication backend and browser-local simulated financial data.
+## 🚀 Try VYRA
 
----
+<div align="center">
 
-## `05 / ENTER VYRA`
+### [vyra-889o.onrender.com](https://vyra-889o.onrender.com/)
 
-### Start the experience on your machine.
+**Open the live experience →**
 
-**01 — Clone the source**
+</div>
+
+The public deployment runs in demo mode. Create an account to explore the interface and its account workspace.
+
+> **Demo notice:** Payments, requests, balances and savings activity are simulations. No bank account, UPI rail or real-money settlement is connected. Do not enter real payment credentials or sensitive financial information.
+
+### Deployment notes
+
+VYRA is hosted on Render's free web-service tier. The service may take a short time to wake after inactivity. Its SQLite database is stored on an ephemeral filesystem, so demo accounts and saved workspace data may reset after a restart, redeploy or spin-down.
+
+## 🛠 Run it locally
+
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/oishipaul45-engineer/VYRA.git
 cd VYRA
 ```
 
-**02 — Install the frontend**
+### 2. Install frontend dependencies
 
 ```bash
 npm install
 ```
 
-**03 — Launch the interface**
+### 3. Configure the backend
+
+Create `backend/.env` and set a private JWT secret:
+
+```env
+VYRA_JWT_SECRET=replace-with-a-private-secret-at-least-32-characters
+```
+
+Install the Python dependencies:
+
+```bash
+cd backend
+python -m pip install -r requirements.txt
+```
+
+### 4. Start the API
+
+From the `backend` directory:
+
+```bash
+python -m uvicorn app:app --reload --port 8000
+```
+
+### 5. Start the frontend
+
+In a second terminal, from the repository root:
 
 ```bash
 npm run dev
 ```
 
-**04 — Launch the local backend**
+Open the local URL printed by Vite.
 
-Create `backend/.env` with a private `VYRA_JWT_SECRET` of at least 32 characters.
+### Useful commands
 
-Install Python dependencies from `backend/requirements.txt`, then start the FastAPI server:
+| Command | Purpose |
+|:--|:--|
+| `npm run dev` | Start the Vite development server |
+| `npm run build` | Type-check and build the frontend |
+| `npm run preview` | Preview the production build |
+| `npm run lint` | Run ESLint |
 
-```bash
-cd backend
-python -m pip install -r requirements.txt
-python -m uvicorn app:app --port 8000
-```
+## 🔐 Safety & scope
 
-Open the address printed by Vite to enter VYRA.
+- VYRA currently demonstrates financial workflows; it is not a banking application.
+- Payment and settlement actions are simulated and do not move real money.
+- The public Render demo uses temporary SQLite storage.
+- Keep `backend/.env`, JWT secrets and local databases out of version control.
+- Production banking integrations would require approved providers, security review and applicable regulatory controls.
 
-> Never commit `backend/.env`, authentication secrets or local user databases.
+## ✦ What's next
 
----
-
-## `06 / THE JOURNEY`
-
-```mermaid
-flowchart LR
-    A["DESIGN"] --> B["INTERACTION"]
-    B --> C["IDENTITY"]
-    C --> D["CONNECTED DATA"]
-    D --> E["DEPLOYMENT"]
-    E --> F["PAYMENT INTEGRATIONS"]
-
-    style A fill:#FF7040,color:#fff,stroke:#FF7040
-    style B fill:#FF7040,color:#fff,stroke:#FF7040
-    style C fill:#FF7040,color:#fff,stroke:#FF7040
-```
-
-**Current foundations:** immersive frontend, simulated financial workflows and local authentication.
-
-**Next direction:** persistent account-linked financial data, deployment, better insights and collaborative features.
-
-**Long-term exploration:** real payment connectivity through appropriately regulated partners, with the required compliance and security controls.
-
----
-
-## `07 / FINANCIAL INTEGRITY`
-
-VYRA's current payment and balance experiences are simulations. No actual bank transfers, UPI settlements or real-money transactions are enabled.
-
-The authentication system is intended for local development and needs additional production security work before public deployment.
+VYRA's foundation brings together an expressive interface, interactive 3D scenes, account access and simulated financial workflows. The next stage is focused on stronger persistence, deeper insights, and carefully designed integrations that meet the security and compliance requirements of real financial services.
 
 ---
 
 <div align="center">
 
-### FINANCE, WITHOUT THE ORDINARY.
-
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=800&size=25&duration=2400&pause=1200&color=FF7040&center=true&vCenter=true&width=700&lines=DESIGNED+TO+MOVE.;BUILT+TO+FEEL+DIFFERENT.;VYRA+%E2%80%94+MONEY+IN+MOTION." alt="VYRA signature"/>
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=800&size=25&duration=2600&pause=1100&color=45E6D0&center=true&vCenter=true&width=700&lines=MAKE+MONEY+FEEL+LESS+MECHANICAL.;GIVE+FINANCE+A+NEW+DIMENSION.;VYRA+%E2%80%94+MONEY+IN+MOTION." alt="VYRA animated sign-off"/>
 
 <br/>
 
-**CREATED BY [OISHI PAUL](https://github.com/oishipaul45-engineer)**
+**Designed and built by [Oishi Paul](https://github.com/oishipaul45-engineer)**
 
-[![GitHub](https://img.shields.io/badge/EXPLORE%20THE%20SOURCE-VYRA-FF7040?style=for-the-badge&logo=github&logoColor=white)](https://github.com/oishipaul45-engineer/VYRA)
+[**LIVE DEMO**](https://vyra-889o.onrender.com/) · [**SOURCE CODE**](https://github.com/oishipaul45-engineer/VYRA)
 
 <br/>
 
-**VYRA® / MONEY IN MOTION**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:FF7040,50:6031AB,100:12101C" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:45E6D0,45:6031AB,100:10101C" width="100%" alt="VYRA footer"/>
 
 </div>
